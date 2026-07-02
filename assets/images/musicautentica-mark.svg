@@ -1,0 +1,52 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 430 500" role="img" aria-label="Musicautentica mark">
+  <defs>
+    <linearGradient id="dress" x1="85" y1="95" x2="335" y2="455" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff3a9a"/>
+      <stop offset=".56" stop-color="#ec1d7f"/>
+      <stop offset="1" stop-color="#ce1369"/>
+    </linearGradient>
+    <linearGradient id="shade" x1="120" y1="175" x2="360" y2="500" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffffff" stop-opacity=".05"/>
+      <stop offset="1" stop-color="#9c0c5d" stop-opacity=".28"/>
+    </linearGradient>
+    <filter id="softShadow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="12" stdDeviation="12" flood-color="#5e1a5b" flood-opacity=".18"/>
+    </filter>
+  </defs>
+
+  <g filter="url(#softShadow)">
+    <path d="M220 110
+      C176 132 152 168 164 206
+      C178 250 220 272 250 314
+      C300 384 360 430 342 478
+      C324 488 294 452 257 430
+      C216 406 166 427 110 446
+      C59 463 28 424 48 382
+      C71 331 128 309 153 278
+      C176 250 164 219 133 192
+      C162 164 188 134 220 110Z" fill="url(#dress)"/>
+    <path d="M224 116 C190 170 204 250 244 304 C285 357 328 405 338 465
+      C314 431 275 391 232 368 C197 348 154 370 104 395
+      C80 407 58 400 50 381 C80 330 130 310 153 278 C176 251 166 218 135 190 C160 164 190 129 224 116Z"
+      fill="url(#shade)" opacity=".45"/>
+    <path d="M82 389 C55 407 42 435 43 470 C22 435 22 397 47 363 C72 329 120 305 150 278
+      C130 320 112 358 82 389Z" fill="#e91d83"/>
+    <path d="M128 388 C190 362 244 345 300 370 C250 354 194 371 132 414Z" fill="#3a1958" opacity=".9"/>
+  </g>
+
+  <g>
+    <ellipse cx="220" cy="84" rx="29" ry="32" fill="#ba77e4"/>
+    <path d="M214 51 C232 47 242 58 240 77 C226 68 216 68 204 75 C199 65 202 55 214 51Z" fill="#95d9ff"/>
+    <circle cx="209" cy="82" r="3.3" fill="#2e164c"/>
+    <circle cx="226" cy="82" r="3.3" fill="#2e164c"/>
+    <circle cx="215" cy="99" r="3" fill="#2e164c"/>
+    <circle cx="232" cy="101" r="3" fill="#2e164c"/>
+    <circle cx="199" cy="101" r="3" fill="#2e164c"/>
+    <path d="M185 84 C166 65 153 43 168 27 C183 12 216 34 225 47
+             C238 23 271 12 292 26 C314 40 300 68 274 87
+             C259 98 244 103 238 119" fill="none" stroke="#18bde0" stroke-width="7" stroke-linecap="round"/>
+    <path d="M232 48 C255 35 283 31 297 43" fill="none" stroke="#18bde0" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+    <path d="M145 106 C132 115 122 115 115 108" fill="none" stroke="#fff8ee" stroke-width="8" stroke-linecap="round"/>
+    <path d="M292 107 C305 116 316 116 324 108" fill="none" stroke="#fff8ee" stroke-width="8" stroke-linecap="round"/>
+  </g>
+</svg>

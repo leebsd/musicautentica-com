@@ -1,0 +1,452 @@
+/* Musicautentica static landing page */
+:root {
+  --paper: #fff4e5;
+  --paper-deep: #f5ddbf;
+  --cream-edge: #fff8e9;
+  --pink: #ee2b8a;
+  --pink-soft: #f3a5bd;
+  --magenta: #d91975;
+  --purple: #4d357f;
+  --muted-post: #b88475;
+  --shadow: rgba(71, 42, 54, .18);
+}
+
+* { box-sizing: border-box; }
+
+html, body { min-height: 100%; }
+
+body {
+  margin: 0;
+  color: #2c2141;
+  font-family: Montserrat, Arial, sans-serif;
+  background:
+    radial-gradient(circle at 10% 12%, rgba(255,255,255,.7), transparent 18rem),
+    radial-gradient(circle at 85% 85%, rgba(238,43,138,.08), transparent 24rem),
+    linear-gradient(135deg, #fff8ec 0%, var(--paper) 52%, #ffe9d0 100%);
+  overflow-x: hidden;
+}
+
+.page {
+  position: relative;
+  min-height: 100svh;
+  padding: clamp(1.1rem, 2.3vw, 2.35rem);
+  isolation: isolate;
+}
+
+.paper-grain {
+  position: fixed;
+  inset: 0;
+  z-index: -3;
+  pointer-events: none;
+  opacity: .36;
+  background-image:
+    radial-gradient(circle at 30% 18%, rgba(97, 62, 32, .11) 0 1px, transparent 1px),
+    radial-gradient(circle at 65% 50%, rgba(238, 43, 138, .10) 0 1px, transparent 1px),
+    radial-gradient(circle at 44% 80%, rgba(67, 38, 94, .08) 0 1px, transparent 1px);
+  background-size: 21px 21px, 30px 30px, 43px 43px;
+}
+
+.page-frame {
+  position: fixed;
+  inset: clamp(.9rem, 1.65vw, 1.7rem);
+  z-index: -1;
+  border: 2px solid rgba(238, 43, 138, .68);
+  border-radius: clamp(1.1rem, 2.4vw, 1.9rem);
+  pointer-events: none;
+}
+
+.page-frame::before {
+  content: "";
+  position: absolute;
+  inset: .48rem;
+  border: 1px solid rgba(238, 43, 138, .36);
+  border-radius: calc(clamp(1.1rem, 2.4vw, 1.9rem) - .34rem);
+}
+
+.site-header {
+  width: min(1180px, 100%);
+  margin: 0 auto;
+  min-height: clamp(5.25rem, 10vw, 7.2rem);
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(7rem, 1fr);
+  align-items: center;
+  gap: 1rem;
+}
+
+.brand {
+  justify-self: start;
+  display: inline-flex;
+  align-items: center;
+  gap: .45rem;
+  color: var(--pink);
+  text-decoration: none;
+  font-family: Caveat, "Brush Script MT", cursive;
+  font-size: clamp(2.4rem, 4.2vw, 4.25rem);
+  font-weight: 700;
+  line-height: .85;
+  letter-spacing: .005em;
+  text-shadow: 0 1px 0 rgba(255,255,255,.65);
+  white-space: nowrap;
+}
+
+.brand b {
+  font-size: .74em;
+  line-height: 1;
+  transform: rotate(9deg) translateY(-.02em);
+}
+
+.nav {
+  justify-self: center;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.nav a {
+  position: relative;
+  color: var(--pink);
+  text-decoration: none;
+  text-transform: uppercase;
+  letter-spacing: .18em;
+  font-weight: 800;
+  font-size: clamp(.86rem, 1.2vw, 1rem);
+  padding: .6rem .9rem 1rem;
+}
+
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  bottom: .42rem;
+  width: 4.4rem;
+  height: .22rem;
+  border-radius: 999px;
+  background: var(--pink);
+  transform: translateX(-50%) rotate(-3deg);
+}
+
+.stamp-wrap {
+  justify-self: end;
+  position: relative;
+  width: clamp(9rem, 16vw, 14rem);
+  height: clamp(5.2rem, 8vw, 7.4rem);
+}
+
+.stamp {
+  position: absolute;
+  right: .3rem;
+  top: .25rem;
+  width: clamp(4.3rem, 7vw, 5.85rem);
+  aspect-ratio: .82 / 1;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: .12rem;
+  color: rgba(238, 43, 138, .78);
+  background:
+    linear-gradient(145deg, rgba(238,43,138,.18), rgba(244,151,135,.25)),
+    repeating-linear-gradient(-18deg, transparent 0 8px, rgba(255,255,255,.14) 8px 10px);
+  border: 2px solid rgba(238, 43, 138, .42);
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: .08em;
+  font-size: clamp(.78rem, 1.2vw, .95rem);
+  transform: rotate(1.5deg);
+  clip-path: polygon(0 7%,7% 7%,7% 0,15% 0,15% 7%,23% 7%,23% 0,31% 0,31% 7%,39% 7%,39% 0,47% 0,47% 7%,55% 7%,55% 0,63% 0,63% 7%,71% 7%,71% 0,79% 0,79% 7%,87% 7%,87% 0,100% 0,100% 13%,93% 13%,93% 21%,100% 21%,100% 29%,93% 29%,93% 37%,100% 37%,100% 45%,93% 45%,93% 53%,100% 53%,100% 61%,93% 61%,93% 69%,100% 69%,100% 77%,93% 77%,93% 85%,100% 85%,100% 100%,87% 100%,87% 93%,79% 93%,79% 100%,71% 100%,71% 93%,63% 93%,63% 100%,55% 100%,55% 93%,47% 93%,47% 100%,39% 100%,39% 93%,31% 93%,31% 100%,23% 100%,23% 93%,15% 93%,15% 100%,7% 100%,7% 93%,0 93%,0 85%,7% 85%,7% 77%,0 77%,0 69%,7% 69%,7% 61%,0 61%,0 53%,7% 53%,7% 45%,0 45%,0 37%,7% 37%,7% 29%,0 29%,0 21%,7% 21%,7% 13%,0 13%);
+}
+
+.stamp span, .stamp em { position: relative; z-index: 1; }
+.stamp em { font-style: normal; font-size: .92em; }
+
+.cancel-lines {
+  position: absolute;
+  right: clamp(4.25rem, 7vw, 5.8rem);
+  top: clamp(1.1rem, 2vw, 1.75rem);
+  width: clamp(5.1rem, 8vw, 6.8rem);
+  opacity: .42;
+}
+
+.cancel-lines i {
+  display: block;
+  height: .55rem;
+  border-top: 2px solid var(--muted-post);
+  border-radius: 50%;
+}
+
+.cancel-circle {
+  position: absolute;
+  right: clamp(3.6rem, 5.7vw, 4.9rem);
+  top: clamp(1.5rem, 2.6vw, 2.4rem);
+  width: clamp(2.7rem, 5vw, 4rem);
+  aspect-ratio: 1;
+  border: 2px solid rgba(184, 132, 117, .34);
+  border-radius: 50%;
+  opacity: .8;
+}
+
+.hero {
+  width: min(1080px, 88vw);
+  margin: clamp(1.2rem, 2vw, 2.1rem) auto 0;
+  position: relative;
+}
+
+.postcard {
+  position: relative;
+  overflow: hidden;
+  aspect-ratio: 16 / 9.75;
+  border: clamp(.55rem, 1vw, .8rem) solid rgba(255, 250, 235, .98);
+  border-radius: .16rem;
+  background: var(--paper-deep);
+  box-shadow:
+    0 1.2rem 2.5rem rgba(80, 48, 51, .19),
+    0 .18rem .6rem rgba(70, 40, 35, .14);
+  isolation: isolate;
+}
+
+.postcard::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 10;
+  pointer-events: none;
+  box-shadow: inset 0 0 0 1px rgba(89, 58, 42, .08);
+}
+
+.postcard::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 3;
+  pointer-events: none;
+  background:
+    linear-gradient(to top, rgba(86, 34, 70, .10), transparent 40%),
+    radial-gradient(circle at 70% 33%, rgba(255, 218, 96, .24), transparent 26%);
+  mix-blend-mode: soft-light;
+}
+
+.mountains {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center center;
+  z-index: 1;
+  filter: saturate(1.08) contrast(1.01) brightness(1.03);
+}
+
+.sunwash {
+  position: absolute;
+  inset: 0;
+  z-index: 2;
+  pointer-events: none;
+  background:
+    linear-gradient(90deg, rgba(238,43,138,.04), rgba(255,208,86,.16), rgba(48,196,224,.05));
+  mix-blend-mode: screen;
+}
+
+.mark {
+  position: absolute;
+  z-index: 6;
+  left: clamp(1.3rem, 4.2vw, 4rem);
+  bottom: clamp(.8rem, 2.4vw, 2.1rem);
+  width: clamp(11rem, 22vw, 17.5rem);
+  max-width: 33%;
+  height: auto;
+  object-fit: contain;
+  filter: drop-shadow(0 .7rem 1.15rem rgba(66, 25, 65, .14));
+}
+
+.quote {
+  position: absolute;
+  z-index: 7;
+  right: clamp(2.6rem, 6.5vw, 5.4rem);
+  top: 35%;
+  margin: 0;
+  max-width: 31%;
+  font-family: Caveat, "Brush Script MT", cursive;
+  font-size: clamp(1.35rem, 2.35vw, 2.25rem);
+  font-weight: 600;
+  line-height: 1.12;
+  color: var(--purple);
+  text-align: left;
+  text-shadow: 0 1px 0 rgba(255,255,255,.24);
+}
+
+.quote span {
+  display: inline-block;
+  margin-top: .55rem;
+  font-size: 1.05em;
+}
+
+.tape {
+  position: absolute;
+  z-index: 12;
+  left: clamp(-.8rem, -1vw, -.25rem);
+  top: clamp(-1.1rem, -1.3vw, -.6rem);
+  width: clamp(7rem, 12vw, 10rem);
+  height: clamp(2rem, 4vw, 3.25rem);
+  background: rgba(238, 43, 138, .20);
+  border: 1px solid rgba(230, 144, 151, .12);
+  transform: rotate(-13deg);
+  box-shadow: 0 .35rem .9rem rgba(148, 86, 82, .08);
+  backdrop-filter: blur(1px);
+}
+
+@media (max-width: 900px) {
+  .page {
+    padding: clamp(1rem, 3vw, 1.45rem);
+  }
+
+  .site-header {
+    min-height: 9.5rem;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "brand nav"
+      ". stamp";
+    align-items: start;
+    gap: .5rem;
+    padding-top: clamp(1.05rem, 3vw, 1.6rem);
+  }
+
+  .brand { grid-area: brand; font-size: clamp(2.25rem, 8.5vw, 3.35rem); }
+  .nav { grid-area: nav; justify-self: end; }
+  .stamp-wrap {
+    grid-area: stamp;
+    justify-self: end;
+    margin-right: clamp(.4rem, 3vw, 1.4rem);
+    margin-top: -.25rem;
+  }
+
+  .hero {
+    width: min(82vw, 620px);
+    margin-top: clamp(.8rem, 1.7vw, 1.2rem);
+  }
+
+  .postcard {
+    aspect-ratio: 4 / 5.22;
+  }
+
+  .mountains {
+    object-position: 56% center;
+  }
+
+  .mark {
+    left: clamp(1rem, 6vw, 3rem);
+    bottom: clamp(1.3rem, 5.4vw, 3.2rem);
+    width: clamp(7.1rem, 24vw, 10.6rem);
+    max-width: 29%;
+  }
+
+  .quote {
+    top: 30%;
+    right: clamp(1rem, 5vw, 2.6rem);
+    max-width: 40%;
+    font-size: clamp(1.28rem, 5vw, 2rem);
+  }
+}
+
+@media (max-width: 560px) {
+  .page { padding: .85rem; }
+
+  .page-frame {
+    inset: .72rem;
+    border-width: 1.5px;
+    border-radius: 1.35rem;
+  }
+
+  .page-frame::before {
+    inset: .38rem;
+  }
+
+  .site-header {
+    width: calc(100% - 1.1rem);
+    min-height: 8.6rem;
+    padding-top: .9rem;
+  }
+
+  .brand {
+    font-size: clamp(1.95rem, 8.5vw, 2.55rem);
+    gap: .25rem;
+    max-width: 76vw;
+  }
+
+  .nav a {
+    font-size: .78rem;
+    letter-spacing: .16em;
+    padding: .35rem .2rem .9rem;
+  }
+
+  .nav a::after {
+    width: 3.7rem;
+    bottom: .35rem;
+    height: .18rem;
+  }
+
+  .stamp-wrap {
+    width: 7.7rem;
+    height: 4.8rem;
+    margin-top: -.15rem;
+  }
+
+  .stamp {
+    width: 3.9rem;
+    font-size: .68rem;
+  }
+
+  .cancel-lines {
+    width: 4.5rem;
+    right: 3.55rem;
+    top: 1.05rem;
+  }
+
+  .cancel-lines i {
+    height: .43rem;
+    border-top-width: 1.5px;
+  }
+
+  .cancel-circle {
+    width: 2.35rem;
+    right: 3rem;
+    top: 1.25rem;
+  }
+
+  .hero {
+    width: min(86vw, 390px);
+    margin-top: .4rem;
+  }
+
+  .postcard {
+    aspect-ratio: 4 / 5.35;
+    border-width: .48rem;
+  }
+
+  .tape {
+    width: 5.5rem;
+    height: 1.9rem;
+    left: -.5rem;
+    top: -.75rem;
+  }
+
+  .quote {
+    top: 29%;
+    right: .9rem;
+    max-width: 42%;
+    font-size: clamp(1.08rem, 5.25vw, 1.55rem);
+    line-height: 1.1;
+  }
+
+  .mark {
+    width: clamp(6.6rem, 27vw, 8.6rem);
+    max-width: 31%;
+    left: .9rem;
+    bottom: 1rem;
+  }
+}
+
+@media (max-width: 380px) {
+  .brand { font-size: 1.78rem; }
+  .hero { width: 87vw; }
+  .quote { font-size: 1rem; right: .7rem; }
+  .mark { width: 7.7rem; }
+}
